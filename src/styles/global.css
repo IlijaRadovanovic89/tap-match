@@ -1,0 +1,79 @@
+@import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  /* ===== BACKGROUND COLORS ===== */
+  --color-bg-main: #0e0e0e; /* main app background */
+  --color-bg-secondary: #1a1a1a; /* cards, panels, inputs */
+  --color-bg-tertiary: #111111; /* hover / deep background */
+
+  /* ===== BRAND / ACCENT COLORS ===== */
+  --color-gold: #b68c2e; /* dirty gold – primary brand */
+  --color-gold-light: #cfa94a; /* hover / glow */
+  --color-gold-dark: #9c7420; /* pressed / darker gold */
+
+  /* ===== TEXT COLORS ===== */
+  --color-text-primary: #f5f5f5; /* main text */
+  --color-text-secondary: #aaaaaa; /* secondary / meta text */
+  --color-text-muted: #777777; /* placeholders / disabled */
+
+  /* ===== PUB / UI ACCENTS ===== */
+  --color-green: #1f2d1f; /* pub green */
+  --color-green-light: #2e4430; /* hover green */
+  --color-brown: #4a341f; /* warm brown accent */
+
+  /* ===== STATUS COLORS ===== */
+  --color-success: #2ecc71;
+  --color-warning: #f1c40f;
+  --color-error: #e74c3c;
+
+  /* ===== BORDERS & DIVIDERS ===== */
+  --color-border-default: #2a2a2a;
+  --color-border-gold: #b68c2e;
+
+  /* ===== SHADOWS ===== */
+  --shadow-soft: 0px 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-gold-glow: 0px 0px 12px rgba(182, 140, 46, 0.35);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+html,
+body {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-primary);
+  font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: "Bebas Neue", sans-serif;
+  letter-spacing: 0.04em;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 24px;
+  padding-right: 24px;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-left: 16px;
+    padding-right: 16px;
+  }
+}

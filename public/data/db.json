@@ -1,0 +1,172 @@
+[
+  {
+    "id": 1,
+    "homeTeam": "Liverpool",
+    "awayTeam": "Manchester City",
+    "league": "premier-league",
+    "pub": {
+      "name": "Beer Garden",
+      "area": "Dorćol",
+      "distanceKm": 0.8
+    },
+    "time": "Sat, 16 Aug 2025 • 20:45",
+    "crowd": { "going": 7, "capacity": 12 },
+    "message": "Big season opener 🔴",
+    "host": "MilošLFC",
+    "friendsGoing": true,
+    "isTrending": true
+  },
+  {
+    "id": 2,
+    "homeTeam": "Arsenal",
+    "awayTeam": "Chelsea",
+    "league": "premier-league",
+    "pub": {
+      "name": "Black Turtle",
+      "area": "Centar",
+      "distanceKm": 1.4
+    },
+    "time": "Sun, 17 Aug 2025 • 18:30",
+    "crowd": { "going": 6, "capacity": 10 },
+    "message": "London derby 🔥",
+    "host": "Gunner88",
+    "friendsGoing": false,
+    "isTrending": true
+  },
+  {
+    "id": 3,
+    "homeTeam": "Manchester United",
+    "awayTeam": "Tottenham",
+    "league": "premier-league",
+    "pub": {
+      "name": "The Three Carrots",
+      "area": "Zeleni venac",
+      "distanceKm": 0.6
+    },
+    "time": "Sat, 23 Aug 2025 • 18:00",
+    "crowd": { "going": 9, "capacity": 14 },
+    "message": "United at home 🔴",
+    "host": "RedDevil",
+    "friendsGoing": true,
+    "isTrending": true
+  },
+  {
+    "id": 4,
+    "homeTeam": "Newcastle United",
+    "awayTeam": "Aston Villa",
+    "league": "premier-league",
+    "pub": {
+      "name": "Craft Beer House",
+      "area": "Dorćol",
+      "distanceKm": 1.1
+    },
+    "time": "Sat, 30 Aug 2025 • 15:00",
+    "crowd": { "going": 4, "capacity": 10 },
+    "message": "Proper EPL clash",
+    "host": "Geordie",
+    "friendsGoing": false,
+    "isTrending": false
+  },
+  {
+    "id": 5,
+    "homeTeam": "Everton",
+    "awayTeam": "West Ham",
+    "league": "premier-league",
+    "pub": {
+      "name": "Old London Pub",
+      "area": "Vračar",
+      "distanceKm": 2.3
+    },
+    "time": "Sun, 31 Aug 2025 • 16:00",
+    "crowd": { "going": 3, "capacity": 8 },
+    "message": "Tough away day",
+    "host": "ToffeeBoy",
+    "friendsGoing": false,
+    "isTrending": false
+  },
+  {
+    "id": 6,
+    "homeTeam": "Brighton",
+    "awayTeam": "Brentford",
+    "league": "premier-league",
+    "pub": {
+      "name": "Seaside Pub",
+      "area": "Novi Beograd",
+      "distanceKm": 3.0
+    },
+    "time": "Sat, 13 Sep 2025 • 15:00",
+    "crowd": { "going": 5, "capacity": 9 },
+    "message": "Underrated matchup",
+    "host": "Seagull",
+    "friendsGoing": false,
+    "isTrending": false
+  },
+  {
+    "id": 7,
+    "homeTeam": "Leicester City",
+    "awayTeam": "Nottingham Forest",
+    "league": "premier-league",
+    "pub": {
+      "name": "King Power Bar",
+      "area": "Zemun",
+      "distanceKm": 4.1
+    },
+    "time": "Sun, 14 Sep 2025 • 17:30",
+    "crowd": { "going": 6, "capacity": 10 },
+    "message": "Midlands rivalry",
+    "host": "FoxesFan",
+    "friendsGoing": false,
+    "isTrending": false
+  },
+  {
+    "id": 8,
+    "homeTeam": "Crystal Palace",
+    "awayTeam": "Fulham",
+    "league": "premier-league",
+    "pub": {
+      "name": "South London Pub",
+      "area": "Savski venac",
+      "distanceKm": 2.5
+    },
+    "time": "Sat, 20 Sep 2025 • 16:00",
+    "crowd": { "going": 4, "capacity": 8 },
+    "message": "London neighbors",
+    "host": "EaglesFan",
+    "friendsGoing": false,
+    "isTrending": false
+  },
+  {
+    "id": 9,
+    "homeTeam": "Wolverhampton",
+    "awayTeam": "Bournemouth",
+    "league": "premier-league",
+    "pub": {
+      "name": "Molineux Corner",
+      "area": "Voždovac",
+      "distanceKm": 3.4
+    },
+    "time": "Sat, 27 Sep 2025 • 15:00",
+    "crowd": { "going": 3, "capacity": 7 },
+    "message": "Scrappy game incoming",
+    "host": "WolvesGuy",
+    "friendsGoing": false,
+    "isTrending": false
+  },
+  {
+    "id": 10,
+    "homeTeam": "Tottenham",
+    "awayTeam": "Liverpool",
+    "league": "premier-league",
+    "pub": {
+      "name": "North London Bar",
+      "area": "Stari grad",
+      "distanceKm": 1.9
+    },
+    "time": "Sun, 5 Oct 2025 • 18:30",
+    "crowd": { "going": 8, "capacity": 12 },
+    "message": "Proper Sunday night EPL ⚽",
+    "host": "Spursy",
+    "friendsGoing": true,
+    "isTrending": true
+  }
+]
